@@ -1,0 +1,328 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 53.6234773633,
+        "Shape_Area": 1.05027154036,
+        "ADM1_EN": "Autonomous Region in Muslim Mindanao",
+        "ADM1_PCODE": "PH150000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "ARMM",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 8.02745436361,
+        "Shape_Area": 1.5467120982,
+        "ADM1_EN": "Cordillera Administrative Region",
+        "ADM1_PCODE": "PH140000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "CAR",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 2.3202343624,
+        "Shape_Area": 0.0502164735501,
+        "ADM1_EN": "National Capital Region",
+        "ADM1_PCODE": "PH130000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "NCR",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+     
+      "properties": {
+        "Shape_Leng": 11.2317491725,
+        "Shape_Area": 1.05502713951,
+        "ADM1_EN": "Negros Island Region",
+        "ADM1_PCODE": "PH180000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "NIR",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 14.995100993,
+        "Shape_Area": 1.04398315387,
+        "ADM1_EN": "Region I",
+        "ADM1_PCODE": "PH010000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Ilocos Region",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 19.139048454,
+        "Shape_Area": 2.24181168486,
+        "ADM1_EN": "Region II",
+        "ADM1_PCODE": "PH020000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Cagayan Valley",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 15.9495624898,
+        "Shape_Area": 1.79351268463,
+        "ADM1_EN": "Region III",
+        "ADM1_PCODE": "PH030000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Central Luzon",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 27.6241150111,
+        "Shape_Area": 1.3267104351,
+        "ADM1_EN": "Region IV-A",
+        "ADM1_PCODE": "PH040000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Calabarzon",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 78.8047347261,
+        "Shape_Area": 2.2203743969,
+        "ADM1_EN": "Region IV-B",
+        "ADM1_PCODE": "PH170000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Mimaropa",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 23.181751458,
+        "Shape_Area": 1.19667681346,
+        "ADM1_EN": "Region IX",
+        "ADM1_PCODE": "PH090000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Zamboanga Peninsula",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 44.923243573,
+        "Shape_Area": 1.44632425753,
+        "ADM1_EN": "Region V",
+        "ADM1_PCODE": "PH050000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Bicol Region",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 18.6372988336,
+        "Shape_Area": 1.02496909344,
+        "ADM1_EN": "Region VI",
+        "ADM1_PCODE": "PH060000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Western Visayas",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 23.793611498,
+        "Shape_Area": 0.755570502538,
+        "ADM1_EN": "Region VII",
+        "ADM1_PCODE": "PH070000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Central Visayas",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 42.0211792693,
+        "Shape_Area": 1.72680414367,
+        "ADM1_EN": "Region VIII",
+        "ADM1_PCODE": "PH080000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Eastern Visayas",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 15.0120328605,
+        "Shape_Area": 1.43511522221,
+        "ADM1_EN": "Region X",
+        "ADM1_PCODE": "PH100000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Northern Mindanao",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 17.9342219546,
+        "Shape_Area": 1.53997149407,
+        "ADM1_EN": "Region XI",
+        "ADM1_PCODE": "PH110000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Davao Region",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      
+      "properties": {
+        "Shape_Leng": 13.2307455333,
+        "Shape_Area": 1.47106760755,
+        "ADM1_EN": "Region XII",
+        "ADM1_PCODE": "PH120000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Soccsksargen",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Shape_Leng": 28.1667541747,
+        "Shape_Area": 1.54082032643,
+        "ADM1_EN": "Region XIII",
+        "ADM1_PCODE": "PH160000000",
+        "ADM1_REF": "",
+        "ADM1ALT1EN": "Caraga",
+        "ADM1ALT2EN": "",
+        "ADM0_EN": "Philippines (the)",
+        "ADM0_PCODE": "PH",
+        "date": "2016-06-15T00:00:00.000Z",
+        "validOn": "2018-01-30T00:00:00.000Z",
+        "validTo": "1899-11-30T00:00:00.000Z"
+      }
+    }
+  ]
+}

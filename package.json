@@ -1,0 +1,25 @@
+{
+  "name": "philippines-json-maps",
+  "version": "1.0.0",
+  "description": "[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://raw.githubusercontent.com/faeldon/philippines-json-maps/master/LICENSE)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faeldon/philippines-json-maps.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/faeldon/philippines-json-maps/issues"
+  },
+  "homepage": "https://github.com/faeldon/philippines-json-maps#readme",
+  "dependencies": {
+    "inquirer": "^13.4.2",
+    "prettier": "^3.8.3"
+  }
+}

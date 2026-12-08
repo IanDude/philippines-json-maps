@@ -3,3 +3,6 @@ scripts/processed/
 
 # Cruft
 .DS_Store
+
+node_modules/
+# json
